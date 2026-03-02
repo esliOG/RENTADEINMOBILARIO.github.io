@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InmoApp - Encuentra tu Hogar Ideal</title>
+    <meta name="description" content="Descarga InmoApp para encontrar la casa de tus sueños. Rentar propiedades fácilmente con nuestra aplicación.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="icon">🏠</span>
+                <h1>InmoApp</h1>
+            </div>
+        </header>
+        
+        <main class="content">
+            <div class="text-section">
+                <span class="badge">Nueva Versión 1.0.4</span>
+                <h2 class="title">Rentar la casa de tus sueños <br> <span class="highlight">nunca fue tan fácil.</span></h2>
+                <p class="description">Descarga nuestra aplicación y explora miles de propiedades en renta con recorridos virtuales, contacto directo con propietarios y contratos digitales seguros.</p>
+                
+                <div class="action-section">
+                    <a href="InmoApp.apk" download id="download-btn" class="download-btn">
+                        <span class="btn-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 16L12 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M9 13L12 16L15 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M20 18H4v-2h16v2z" fill="currentColor"/>
+                            </svg>
+                        </span>
+                        <div class="btn-text">
+                            <span class="btn-title">Descargar APK</span>
+                            <span class="btn-subtitle">Para Android (V 1.0.4)</span>
+                        </div>
+                    </a>
+                    <p class="security-note">🔒 Descarga directa, funcional y segura</p>
+                </div>
+            </div>
+            
+            <div class="image-section">
+                <div class="phone-mockup">
+                    <div class="screen">
+                        <div class="app-ui">
+                            <div class="app-header">
+                                <h3>Propiedades Destacadas</h3>
+                            </div>
+                            <div class="card">
+                                <div class="card-img" style="background: linear-gradient(135deg, #a78bfa, #818cf8);">🏙️</div>
+                                <div class="card-info">
+                                    <div class="card-price">$12,000 / mes</div>
+                                    <div class="card-title">Departamento Centro</div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-img" style="background: linear-gradient(135deg, #34d399, #10b981);">🏡</div>
+                                <div class="card-info">
+                                    <div class="card-price">$25,000 / mes</div>
+                                    <div class="card-title">Casa con Jardín</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="toast" class="toast">¡Descarga de la APK iniciada!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
